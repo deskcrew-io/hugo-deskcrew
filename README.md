@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/webmilmind1/hugo-deskcrew/stargazers"><img src="https://img.shields.io/github/stars/webmilmind1/hugo-deskcrew?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
-  <a href="https://github.com/webmilmind1/hugo-deskcrew"><img src="https://img.shields.io/github/license/webmilmind1/hugo-deskcrew?style=flat&label=License&color=e3a82b" alt="License"></a>
+  <a href="https://github.com/deskcrew-io/hugo-deskcrew/stargazers"><img src="https://img.shields.io/github/stars/deskcrew-io/hugo-deskcrew?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
+  <a href="https://github.com/deskcrew-io/hugo-deskcrew"><img src="https://img.shields.io/github/license/deskcrew-io/hugo-deskcrew?style=flat&label=License&color=e3a82b" alt="License"></a>
 </p>
 
 <p align="center">
@@ -31,7 +31,9 @@
   <a href="https://www.youtube.com/channel/UCW7g7TLiUbnK8zWF513ckFA"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logoColor=white&logo=youtube" alt="Watch on YouTube"></a>
 </p>
 
-<p align="center"><i>⭐ Help more people find DeskCrew. Star this repo!</i></p>
+<p align="center">
+  <a href="https://github.com/deskcrew-io/hugo-deskcrew"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star this repository. One click helps other small teams find us." width="640"></a>
+</p>
 <!-- deskcrew-header:end -->
 
 ![DeskCrew widget for Hugo](https://deskcrew.io/packages/deskcrew-hugo.gif)
@@ -52,14 +54,14 @@ Works with PaperMod, Docsy, Hextra, Book, Ananke, Blowfish and any other theme, 
 As a Hugo module:
 
 ```
-hugo mod get github.com/webmilmind1/hugo-deskcrew
+hugo mod get github.com/deskcrew-io/hugo-deskcrew
 ```
 
 ```toml
 # hugo.toml
 [module]
   [[module.imports]]
-    path = "github.com/webmilmind1/hugo-deskcrew"
+    path = "github.com/deskcrew-io/hugo-deskcrew"
 
 [params.deskcrew]
   key = "pub_your_widget_key" # from your DeskCrew dashboard, Install page
